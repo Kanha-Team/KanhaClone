@@ -27,7 +27,7 @@ dependencies = [
   "requests==2.34.2",
   "SafoneAPI==1.0.70",
   "six==1.17.0",
-  "spotipy==2.26.0",
+  "spotipy==2.26.1",
   "tgcrypto==1.2.5",
   "unidecode==1.4.0",
   "yt-dlp==2026.11.23",
